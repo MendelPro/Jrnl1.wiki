@@ -1,0 +1,5 @@
+I am not sure what you want from me. I sent you multiple emails saying that I was having trouble navigating the journal entries and you brushed me off. I can figure out how Github works, that was not my issue, and I never said it was. The issue is that I am not sure what you want me to write, nor how I'll be able to do these weekly given my disabilities. I can learn how to make a game. I cannot learn how to satisfy your requirements with my disabilities.
+
+I already have a detailed design, idea, and plan for my game. I can make art assets, sound effects, designs, and more, but I want to learn how to use Unity and researching the code stuff. Sending me a textbook does not tell me anything. I apologise if I'm being brash, I'm just starting to get really frustrated because I haven't learned anything and there is no clear pathway forward.
+
+I have an entire outline for a design document. I want to run it by you and get some pointers on where to start. I will post my design outline in the MendelPro Repository.
