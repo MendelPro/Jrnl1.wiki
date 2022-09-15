@@ -1,4 +1,6 @@
-The game is called Rig config. It is a physics-based point and click puzzle game about building computer setups in limited/spaces.
+The game is called _**_Rig config_**_. 
+
+It is a physics-based point and click puzzle game about building computer setups in limited/spaces.
 
 In each level there will be different objects/devices that players will have to connect in different locations and circumstances.
 
