@@ -1,14 +1,9 @@
 **Working Title:** __Rig Config__. 
 
-**Concept:** It is a __physics-based point and click puzzle game about building computer setups in limited/spaces__.
-
-In each level there will be __different objects/devices__ that players will have to __connect in different locations and circumstances__.
-
-Players will be challenged to creatively solve spatial awareness/navigation puzzles with a small dose of physics built into it. Each level will get more absurd and challenge the player in different ways.
+**Concept:** It is a __physics-based point and click puzzle game about building computer setups in limited/spaces__. In each level there will be __different objects/devices__ that players will have to __connect in different locations and circumstances__. Players will be challenged to creatively solve spatial awareness/navigation puzzles with a small dose of physics built into it. Each level will get more absurd and challenge the player in different ways.
 
 
 **Proof of Concept:** For example, you have to set up a desktop computer, one monitor, and a giant keyboard on a child’s desk using one power outlet, and it is up to the player to figure out how to do it within a certain set of given limitations.
-
 
 
 **Influences/Games that are Similar:** Rig Config has spatial navigation aspects adjacent to “_Unpacking_”; the interactions are similar to the point and click “_Rusty Lake_” games; and the developmental inspirations come from the games of _Lucas Pope_. To clarify the relevance of this, Lucas Pope is a solo developer who does nearly everything himself. Because he's only one person, he has to be clever about how he designs his games so that he can manage the workload. So for example, his work has relatively few animations in them, as animation is generally the most expensive part of game development in terms of both the cost and energy.
