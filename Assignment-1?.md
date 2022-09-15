@@ -16,6 +16,4 @@ In terms of influences or games that are similar: It has the spatial awareness a
 Because the game takes place at individual desks with limited backgrounds, and is at a static angle, I will need to create fewer assets than if the game was a side-scroller.
 
 
-**I choose to make this game in particular because I think the constraints and relatively small scale will be very creator-friendly for a first time developer like myself.** And I also think it will provide me with some room for creative expression.
-
-
+WHY: **I choose to make this game in particular because I think the constraints and relatively small scale will be very creator-friendly for a first time developer like myself.** I also think it will provide me with some room for creative expression while not letting my creative ambitions spiral out of control. 
