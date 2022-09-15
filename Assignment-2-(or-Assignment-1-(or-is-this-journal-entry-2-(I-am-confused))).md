@@ -10,8 +10,6 @@ To give a proof of concept: you have to set up a desktop computer, one monitor, 
 
 Each level will get more absurd and challenge the player in different ways.
 
-
-
 In terms of influences or games that are similar: It has the spatial awareness aspects adjacent to “Unpacking”; the interactions are similar to the point and click “Rusty Lake” games; and the developmental inspirations come from the games of Lucas Pope. To clarify the relevance of this, Lucas Pope is a solo developer who does nearly everything himself. Because he's only one person, he has to be clever about how he designs his games so that he can manage the workload. So for example, his work has relatively few animations in them, as animation is generally the most expensive part of game development in terms of both the cost and energy. Since I am a solo first time developer, I will attempt to be similarly thoughtful about how I save on time and resources. Rig Config will not be an animation heavy game and most of the motion that is in the game will come from the players actions using the point and click and simple visual effects.
 
 
