@@ -16,7 +16,7 @@ Players will be challenged to creatively solve spatial awareness/navigation puzz
 Since I am a solo first time developer, I will attempt to be similarly thoughtful about how I save on time and resources. **Rig Config will not be an animation heavy game and most of the motion that is in the game will come from the players actions using the point and click and simple visual effects.**
 
 
-Because the game **takes place at individual desks with limited backgrounds**, and camera is at a static angle, I will need to create fewer art assets than if the game was a side-scroller or something along those lines.
+Because the game __takes place at individual desks with limited backgrounds and camera is at a static angle, I will need to create fewer art assets than if the game was a side-scroller or something along those lines.
 
 
  **WHY:** I choose to make this game in particular because I think the constraints and relatively small scale will be very creator-friendly for a first time developer like myself. I also think it will provide me with some room for creative expression while not letting my creative ambitions spiral out of control. 
