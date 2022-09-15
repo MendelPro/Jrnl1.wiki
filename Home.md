@@ -1,1 +1,1 @@
-I probably have too detailed of an idea for my game, but I think it's possible to build it.
+Jrnl Entry 2+3
