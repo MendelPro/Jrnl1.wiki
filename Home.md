@@ -9,7 +9,7 @@ Linked-In presentations
 
 Info on his job
 
-One Journal eEntry
+One Journal Entry
 
 Access to O'Reilly
 
