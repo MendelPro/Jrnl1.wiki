@@ -1,6 +1,6 @@
 The game is called _**_Rig Config_**_. 
 
-It is a **physics-based point and click puzzle game** about building computer setups in limited/spaces.
+It is a **physics-based point and click puzzle game about building computer setups in limited/spaces**.
 
 In each level there will be different objects/devices that players will have to connect in different locations and circumstances.
 
