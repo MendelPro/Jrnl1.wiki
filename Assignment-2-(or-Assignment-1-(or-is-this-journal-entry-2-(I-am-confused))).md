@@ -6,7 +6,7 @@ In each level there will be different objects/devices that players will have to 
 
 The core challenges of the will challenge players challenges will include creative problem solving and spatial awareness/navigation, with a small dose of physics puzzles. 
 
-To give a **proof of concept**: you have to set up a desktop computer, one monitor, and a giant keyboard on a child’s desk using one power outlet, and it is up to the player to figure out how to do it within a certain set of given limitations. An example of these limitations 
+To give a **proof of concept**: you have to set up a desktop computer, one monitor, and a giant keyboard on a child’s desk using one power outlet, and it is up to the player to figure out how to do it within a certain set of given limitations.
 
 Each level will get more absurd and challenge the player in different ways.
 
