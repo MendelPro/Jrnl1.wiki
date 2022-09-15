@@ -27,4 +27,4 @@ In all seriousness, I knew about most of what we learned the first class already
 
 However, the main thing I was thinking about during the first class was what type of game I was going to make for the class, and luckily, I already had an idea for it by the end of class.
 
-**Entry 2+3**
+**Entry 2+3:**
