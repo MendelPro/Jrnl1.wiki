@@ -1,4 +1,4 @@
-The game is called _**_Rig config_**_. 
+The game is called _**_Rig Config_**_. 
 
 It is a physics-based point and click puzzle game about building computer setups in limited/spaces.
 
