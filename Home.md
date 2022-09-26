@@ -26,5 +26,36 @@ Requirements for games
 In all seriousness, I knew about most of what we learned the first class already, so it was mainly just a refresher to me. However, the interesting thing to me was that Professor Simon Su (I don't know what to call him) says that he mostly plays 2D games despite the fact that he mainly works with VR technology. That's a very interesting dichotomy. He told us about an interesting technology that's sort of like a CG studio or something like that (I cannot remember the name), except it's a form of VR technology that US Soldiers use for training. It's interesting how many more types of VR exist than we see discussed in the context of video games, as well as how long Virtual Reality technology has been in the works. Simon said he had been researching simulation sickness for over 20 years, which is really interesting to think about, since it's really only been in the public discourse for the last 5-7 years or so. It makes me wonder if Oculus was really as revolutionary as some people think it is.
 
 However, the main thing I was thinking about during the first class was what type of game I was going to make for the class, and luckily, I already had an idea for it by the end of class.
+----------------------------------------------------------------------------------------------------------------------------------------------
 
-**Entry 2+3:**
+**Entry 2:**
+
+_CamMove Script_
+I wrote my first working C# script! I'm so excited. Now I can use the mouse to move the camera left and right. I learned that Unity has two different input managers. There's the legacy method in which you have to write the code out, and the new input manager package that has more of a drag and drop interface that results in generated code. I was struggling to get the camera working using the old one at first since I am horrendous at coding, but I ended up having more trouble with the new one, since I couldn't seem to find an option to have mouse movement as an input. Because of this, I ended up switching back to the old method, which took a little while to do since they hide the setting to do that in an obscure settings menu. I had to restart my script from scratch a few times because switching between the input methods breaks the code, which was very annoying. However, after much trial and error, I eventually figured out how to get the mouse movement working with the legacy input method. The best advice I got from someone was to read code like a sentence, and that caused it to make a lot more sense for me.
+
+I used a couple resources to get the script to work. In each journal entry, I'll try to include every source I use to do things. These are what I used for this:
+
+  -The basic outline of the code was lifted from this wonderful video: https://www.youtube.com/watch?v=zVX9-c_aZVg
+
+  -I read through the Unity documentation for Transforms to learn what the different functions did: https://docs.unity3d.com/ScriptReference/Transform.html
+
+  -I only found this video (and channel) after I finished my script, but this is an excellent introduction to Unity's new input system:  https://youtu.be/m5WsmlEOFiA
+    [This channel, SamYam, is a goldmine of information. She has a full playlist of 38 videos dedicated to **just** the new input system. https://www.youtube.com/playlist?list=PLKUARkaoYQT2nKuWy0mKwYURe2roBGJdr]
+
+  -I had a little bit of help from some programmer friends of mine to understand the syntax.
+
+There are a few questions I still have about parts of the code. I will also be sure to include every question I have in these journal entries:
+  1. What is the f at the end of the float?
+  2. What exactly does [SerializeField] do?
+  3. Why does the string in Get Axis work?
+  4. Why _positionX have a value when I didn't give it one?
+
+Overall I'm happy I was able to figure out how to make this script work. I'll likely have to redo parts of this script, since it'll probably be better to map the camera controls to the A and D keys (a point and click game where the mouse moves the camera will be very uncomfortable to play). However, I feel like if I can make one script, I can certainly make more. I'm excited to make more. I will see Rig Config through to the end.
+
+----------------------------------------------------------------------------------------------------------------------------------------------
+**Entry 3:**
+I wasn't able to do any work for this class last week, so instead of writing a journal entry for it, I'll dedicate this one to discussing my plan for this week, and in the next entry, I'll reflect on what I was able to accomplish and how.
+
+
+----------------------------------------------------------------------------------------------------------------------------------------------
+**Entry 4:**
