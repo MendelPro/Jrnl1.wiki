@@ -57,6 +57,18 @@ Overall I'm happy I was able to figure out how to make this script work. I'll li
 **Entry 3:**
 I wasn't able to do any work for this class last week, so instead of writing a journal entry for it, I'll dedicate this one to discussing my plan for this week, and in the next entry, I'll reflect on what I was able to accomplish and how.
 
+The goals for this week include:
+ -Remapping camera controls to "A" and "D" keys.
+
+ -Create and import a mouse cursor
+
+ -Create script for mouse movement
+
+ -Catch up on my assignments/journal entries.
+
+
+I will also try to:
+ -Make prototype art assets of a desk/dresser.
 
 ----------------------------------------------------------------------------------------------------------------------------------------------
 **Entry 4:**
