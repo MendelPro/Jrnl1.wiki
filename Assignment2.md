@@ -64,10 +64,7 @@ The assets themselves will largely be 2D images drawn by me in either Krita, Ink
 
 In the final version, the backgrounds will be made up from hand drawn layers that will scroll in the opposite direction of the camera's movement. This will give the environments a sense of perspective and Sewertown really come to life. In the prototype, the background will just be a large static image.
 
-
-I choose to make this game in particular because I think the constraints and relatively small scale will be very creator-friendly for a first time developer like myself.  I also think it will provide me with some room for creative expression while not letting my creative ambitions spiral out of control.
-
-I find cursed computer setups to be really funny, so coming up with ways to make players build them will be very fun for me.
+I will also be making custom sound effects for the game. I will record sound effects using my Zoom Handy Pro H4N portable recording device and edit/produce them using Adobe Audition 2018. At a later stage of development, I will likely implement audio middleware software (either FMOD or Wwise) to make more advanced soundscapes. I designed a physics-based audio collision system that automatically adjusts the pitch and volume of a sound depending on the mass and velocity of mobile and stationary objects. By the time the game is in an alpha state, I will develop and implement this system into Rig Config using C#. This will make it so I have to make fewer sound effects and it will make the soundscape more lively.
 
 
 **INTENDED PLATFORMS-**
