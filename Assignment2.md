@@ -48,6 +48,20 @@ If I were to predict an age rating, it would probably be around a PEGI 12 or 16 
 
 **PRESENTATION-**
 
+Rig Config will have a slightly cartoonish, trashy, hand drawn art style. Visual inspirations include Monaho De Felizo's web comic Harvest Decay, the Rusty Lake and Cube Escape games, and Brett Helquist's cover art for Lemony Snicket's _A Series Of Unfortunate Events_.
+
+Rig Config will not be an animation heavy game and most of the motion that is in the game will come from physics systems, the players actions, and simple visual effects.
+
+It takes place at individual desks with limited backgrounds. It uses a simple camera system that pans a little to the left or right, depending on the player's inputs. In the final version of the game, I may update the camera system so that the camera pans along the radius of a circle rather than a straight line. Either way, the camera angle will be mostly static and each level is a part of its own scene, meaning I will need to create fewer art assets than if the game was a side-scroller or something along those lines.
+
+The assets themselves will largely be 2D images drawn by me in either Krita, Inkscape, or in traditional pen and ink. If the full game ends up in 3D, I will use the 2D art assets as the framework/textures for 3D objects.
+
+In the final version, the backgrounds will be made up from hand drawn layers that will scroll in the opposite direction of the camera's movement. This will give the environments a sense of perspective and Sewertown really come to life. In the prototype, the background will just be a large static image.
+
+
+I choose to make this game in particular because I think the constraints and relatively small scale will be very creator-friendly for a first time developer like myself.  I also think it will provide me with some room for creative expression while not letting my creative ambitions spiral out of control.
+
+I find cursed computer setups to be really funny, so coming up with ways to make players build them will be very fun for me.
 
 
 **INTENDED PLATFORMS-**
