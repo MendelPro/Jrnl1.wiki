@@ -9,11 +9,20 @@ Rig Config is a point and click physics puzzle game.
 **BACKGROUND-**
 In the dingiest corners of Philadelphia, the ones that outsiders never go to, there exists a network of strange dumpsters. These are no ordinary dumpsters, as they are merely the entry ways to a hidden city located beneath the Philadelphia sewers. This is how you get to Sewertown (working title). In Rig Config, you play as a worker for Reek Squad-- the tech department of Sewertown.
 
-Sewertown survives off of the forgotten litter of Philadelphia. A broken, soiled couch left next to the dumpster becomes a luxury bed for a Sewertown resident. A broken, wooden dresser makes for an excellent desk. This same principle applies to the computers.
+Sewertown survives off of the forgotten litter of Philadelphia. A torn, soiled couch left next to the dumpster becomes a luxury bed for a Sewertown resident. A broken, wooden dresser makes for an excellent desk. This same principle applies to the computers.
 
 
 **STORY-**
 Rig Config is not a directly story driven game, but its world will capture the imagination of players. Every level is a small vignette of both the bigger world, and an individual inhabitant of Sewertown. Throughout the game, players will see the class disparity between the inhabitants of the city, set up many types of absurd computers, learn bits and pieces about the backgrounds of different characters, and discover the secrets of Sewertown.
+
+**CHARACTERS-**
+The game will not have many onscreen characters, but being that you set up people's computers in their living/working spaces, every level is visually and mechanically reflective of the person who lives there.
+
+Let's say we have a character named Dirk, who is a sketchy dog trainer that lives in a nicer area of Sewertown. He's a heavy smoker with a gambling addiction, and he wasted his money on lottery tickets instead of paying for his house. This brought him to the city beneath the sewers, and to make ends meet, he became a dog trainer despite having no prior experience.
+
+Instead of telling all this backstory to the player through written dialogue, it's visually implied in his level. A dented, homemade dog crate stained with dried blood is placed next to a broken dresser. A shoe on the ground is an ash tray for cigarettes. Sheets of cardboard with mysterious scratches and blemishes lay on the ground around the cage. Lottery tickets are in the drawers of the dresser. All of these things are items the player can interact with to setup Dirk's computer.
+
+The player learns about the character throughout solving the puzzle. Although it may not be as easy to make all these art/physics assets as it would be to simply write a text-based backstory for the characters/levels, it will be more time efficient to do this since it will combine the storytelling, visuals, and gameplay into a single package. It will also be more engaging from a player's standpoint because they don't have to stop the game to read a backstory, and through organically playing the level and discovering what objects are and aren't interactive, their mind will fill in the blanks of story. 
 
 **GAME FLOW-**
 Rig Config is a level-based game. In its final form, the levels will be selected in the Reek Squad offices through letters and emails that the player receives over the course of the game. It functions similarly to a hub level. However, that won't be in the game until a later stage of development.
@@ -23,7 +32,6 @@ Each level will contain its own puzzles and obstacles, but certain mechanics and
 The player will have a variety of obstacles/challenges that have to be contended with. Some obstacles will include gravity (you don't want the computers to fall to the ground or the cables to be unplugged), water, bear traps, flammable objects, dust, windows, and breakable objects.
 
 Over the course of the game, the levels will get more and more involved and absurd. So for the early levels, you may only need to plug in a chunky laptop. But for the later ones, the player will have to set up a comically oversized keyboard, a CRT monitor, a mouse with wheels on the bottom, a a Wi-Fi router, and a webcam on a single shopping cart placed precariously next to a sewage river, with only one power outlet and a zip tie at your disposal. Obviously those examples are two very different extremes, but the idea is that each level will introduce a new obstacle or problem that player to solve using their creativity and wits.
-
 
 I am hoping that parts of the game will make players laugh, partially at things they do and partially at in-game jokes/gags.
 
