@@ -162,5 +162,5 @@ I made my second script, and I feel like I'm starting to develop a workflow. I c
 
         Cause: The Import Settings for CurseYou.png has the texture type set to "Sprite (2D and UI)".
     
-    **FIX:** Set texture type of sprite to Cursor
+    **FIX: Set texture type of sprite to Cursor.**
        [Source-- Answer by ArchVen]: https://forum.unity.com/threads/invalid-texture-used-for-cursor-check-importer-settings-warning-spam-since-unity-5-4-update.435004/]
