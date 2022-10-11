@@ -146,8 +146,8 @@ I made my second script, and I feel like I'm starting to develop a workflow. I c
   
   **1> NullReferenceException: Object reference not set to an instance of an object**
   
-   Problem: Says that and object on line 20 is null. Not sure which one it is.
-    Cause: Accidentally tagged the Main Camera as a Player. 
+        Problem: Says that and object on line 20 is null. Not sure which one it is.
+        Cause: Accidentally tagged the Main Camera as a Player. 
   
    **FIX**: Tag Main Camera as Main Camera
  
