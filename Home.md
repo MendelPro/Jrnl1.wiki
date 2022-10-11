@@ -128,12 +128,12 @@ I made my second script, and I feel like I'm starting to develop a workflow. I c
 
 **Questions:**
 
- 1. What is the difference between screen space and world space?
+ _1. What is the difference between screen space and world space?_
           
           Answer: Screen space is what is viewable on the screen; world space is the world in which the game takes place.
                   Screen position is a Vector2; World Position is a Vector3
 
- 2. What is the difference between a .png and a .bmp?
+ _2. What is the difference between a .png and a .bmp?_
               
               Answer: A PNG is compressed and lossless, whereas a BMP is uncompressed and lossless.
                   BMP renders each individual pixel, whereas a PNG compresses them into a single image. BMPs are larger than PNGs as a result of this.
