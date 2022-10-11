@@ -139,7 +139,7 @@ I made my second script, and I feel like I'm starting to develop a workflow. I c
                   BMP renders each individual pixel, whereas a PNG compresses them into a single image. BMPs are larger than PNGs as a result of this.
 
 
-###**Errors/Solutions**
+### **Errors/Solutions**
   
   **1> NullReferenceException: Object reference not set to an instance of an object**
   
