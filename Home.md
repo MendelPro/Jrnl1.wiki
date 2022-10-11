@@ -35,7 +35,8 @@ However, the main thing I was thinking about during the first class was what typ
 
 I wrote my first working C# script! I'm so excited. Now I can use the mouse to move the camera left and right. I learned that Unity has two different input managers. There's the legacy method in which you have to write the code out, and the new input manager package that has more of a drag and drop interface that results in generated code. I was struggling to get the camera working using the old one at first since I am horrendous at coding, but I ended up having more trouble with the new one, since I couldn't seem to find an option to have mouse movement as an input. Because of this, I ended up switching back to the old method, which took a little while to do since Unity hides the setting to do that in an obscure settings menu. I had to restart my script from scratch a few times because switching between the input methods breaks the code, which was very annoying. However, after much trial and error, I eventually figured out how to get the mouse movement working with the legacy input method. The best advice I got from someone was to read code like a sentence, and that caused it to make a lot more sense for me.
 
-I used a couple resources to get the script to work. In each journal entry, I'll try to include every source I use to do things. These are what I used for this:
+I used a couple resources to get the script to work. In each journal entry, I'll try to include every source I use to do things.
+### **Sources:**
 
   -The basic outline of the code was lifted from this wonderful video: https://www.youtube.com/watch?v=zVX9-c_aZVg
 
@@ -46,7 +47,9 @@ I used a couple resources to get the script to work. In each journal entry, I'll
 
   -I had a little bit of help from some programmer friends of mine to understand the syntax.
 
-There are a few questions I still have about parts of the code. I will also be sure to include every question I have in these journal entries:
+There are a few questions I still have about parts of the code. I will also be sure to include every question I have in these journal entries.
+
+### **Questions:**
   1. What is the f at the end of the float?
   2. What exactly does [SerializeField] do?
   3. Why does the string in Get Axis work?
