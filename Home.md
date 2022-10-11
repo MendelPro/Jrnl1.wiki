@@ -149,7 +149,7 @@ I made my second script, and I feel like I'm starting to develop a workflow. I c
         Problem: Says that and object on line 20 is null. Not sure which one it is.
         Cause: Accidentally tagged the Main Camera as a Player. 
   
-   **FIX**: Tag Main Camera as Main Camera
+   **FIX: Tag Main Camera as Main Camera**
  
   Good Nullref Fix Comment by Kurt Dekker: https://forum.unity.com/threads/why-do-my-music-ignore-the-sliders.993849/#post-6453695
          Here's a blog post he made on it: http://plbm.com/?p=221
@@ -161,6 +161,7 @@ I made my second script, and I feel like I'm starting to develop a workflow. I c
         Problem: I get a warning in the console upon running the game that an invalid texture is used for the cursor. I can still run the game with no hassle, but it's very annoying.
 
         Cause: The Import Settings for CurseYou.png has the texture type set to "Sprite (2D and UI)".
+    
     
     **FIX: Set texture type of sprite to Cursor.**
        [Source-- Answer by ArchVen]: https://forum.unity.com/threads/invalid-texture-used-for-cursor-check-importer-settings-warning-spam-since-unity-5-4-update.435004/]
