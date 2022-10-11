@@ -72,3 +72,28 @@ I will also try to:
 
 ----------------------------------------------------------------------------------------------------------------------------------------------
 **Entry 4:**
+I am very late to writing this because I was struggling with my animation class. I'm looking into solutions on that front so I should hopefully get more consistent work done on Rig Config. Either way, I'm probably not gonna make these journal entries a weekly thing. Although it'll probably affect my grade, I think it'd be more beneficial to me if I write them each time I make some progress on the game or have a plan for what I'm working on next. If anything, I'll probably stagger between writing weekly plans and code reflections. Anyway, on with this journal entry.
+
+_CamMove_
+I rewrote this script so that the camera pans to the left when pressing the "A" key and right when pressing the "D" key. This was a fairly straightforward change, but I got a little stuck when I was trying to use the same variables to do different things. I ended up finding some references on the Unity Answer forums. I was also a little confused because the solution I found was to make a Vector3, but I didn't know I could assign a name to a Vector3. 
+
+ **Sources:** 
+   -[Keyboard Camera Movement] Unity Answer by fredzh
+     https://answers.unity.com/questions/548794/how-to-move-a-camera-only-using-the-arrow-keys.html
+
+   -[KeyCodes]
+    https://docs.unity3d.com/ScriptReference/KeyCode.html
+  
+   -[Clamp On X Axis] Stack Overflow Answer by Steven Mills
+     https://stackoverflow.com/questions/16031087/clamp-x-position-of-object-in-unity-3d
+
+  **Questions:**
+   _1. Why can I make a Vector3 a local variable?_
+       A. I'm not exactly making it a variable, but I can assign a name to a Vector 3. 
+
+  _ 2. Why can't I directly clamp the X axis when I use a key input, but I can when I use the mouse? _
+       A. I'm not too sure why this is the case, but I believe the reason is because was clamping the variable `_positionX` for the mouse-based CamMove script, but I didn't use that variable in the key-based script.
+
+_CursorControl script_
+I made my second script, and I feel like I'm starting to develop a workflow. 
+
