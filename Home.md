@@ -1,4 +1,4 @@
-**Entry 1:** 
+# **Entry 1:** 
 On the first day of Dev Class, my teacher gave to me...
 
 Background on the class
@@ -28,9 +28,9 @@ In all seriousness, I knew about most of what we learned the first class already
 However, the main thing I was thinking about during the first class was what type of game I was going to make for the class, and luckily, I already had an idea for it by the end of class.
 ----------------------------------------------------------------------------------------------------------------------------------------------
 
-**Entry 2:**
+# **Entry 2:**
 
-_CamMove Script_
+## _CamMove Script_
 
 I wrote my first working C# script! I'm so excited. Now I can use the mouse to move the camera left and right. I learned that Unity has two different input managers. There's the legacy method in which you have to write the code out, and the new input manager package that has more of a drag and drop interface that results in generated code. I was struggling to get the camera working using the old one at first since I am horrendous at coding, but I ended up having more trouble with the new one, since I couldn't seem to find an option to have mouse movement as an input. Because of this, I ended up switching back to the old method, which took a little while to do since they hide the setting to do that in an obscure settings menu. I had to restart my script from scratch a few times because switching between the input methods breaks the code, which was very annoying. However, after much trial and error, I eventually figured out how to get the mouse movement working with the legacy input method. The best advice I got from someone was to read code like a sentence, and that caused it to make a lot more sense for me.
 
@@ -54,10 +54,10 @@ There are a few questions I still have about parts of the code. I will also be s
 Overall I'm happy I was able to figure out how to make this script work. I'll likely have to redo parts of this script, since it'll probably be better to map the camera controls to the A and D keys (a point and click game where the mouse moves the camera will be very uncomfortable to play). However, I feel like if I can make one script, I can certainly make more. I'm excited to make more. I will see Rig Config through to the end.
 
 ----------------------------------------------------------------------------------------------------------------------------------------------
-**Entry 3:**
+# **Entry 3:**
 I wasn't able to do any work for this class last week, so instead of writing a journal entry for it, I'll dedicate this one to discussing my plan for this week, and in the next entry, I'll reflect on what I was able to accomplish and how.
 
-The goals for this week include:
+### The goals for this week include:
  -Remapping camera controls to "A" and "D" keys.
 
  -Create and import a mouse cursor
