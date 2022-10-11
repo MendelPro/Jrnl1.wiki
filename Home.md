@@ -96,7 +96,7 @@ I rewrote this script so that the camera pans to the left when pressing the "A" 
 
        A. I'm not exactly making it a variable, but I can assign a name to a Vector 3. 
 
-  _ 2. Why can't I directly clamp the X axis when I use a key input, but I can when I use the mouse? _
+   _2. Why can't I directly clamp the X axis when I use a key input, but I can when I use the mouse?_
 
        A. I'm not too sure why this is the case, but I believe the reason is because was clamping the variable `_positionX` for the mouse-based CamMove script, but I didn't use that variable in the key-based script.
 
