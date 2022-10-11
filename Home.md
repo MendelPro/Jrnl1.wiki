@@ -154,6 +154,11 @@ I made my second script, and I feel like I'm starting to develop a workflow. I c
   Good Nullref Fix Comment by Kurt Dekker: https://forum.unity.com/threads/why-do-my-music-ignore-the-sliders.993849/#post-6453695
          Here's a blog post he made on it: http://plbm.com/?p=221
  
+
+
+
+
+
   
   **2> Invalid texture used for cursor - check importer settings or texture creation.
         Texture must be RGBA32, readable, have alphaIsTransparency enabled and have no mip chain.**
@@ -163,5 +168,6 @@ I made my second script, and I feel like I'm starting to develop a workflow. I c
         Cause: The Import Settings for CurseYou.png has the texture type set to "Sprite (2D and UI)".
     
     
-    **FIX: Set texture type of sprite to Cursor.**
+   **FIX: Set texture type of sprite to Cursor.**
+
        [Source-- Answer by ArchVen]: https://forum.unity.com/threads/invalid-texture-used-for-cursor-check-importer-settings-warning-spam-since-unity-5-4-update.435004/]
