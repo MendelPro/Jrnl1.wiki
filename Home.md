@@ -80,7 +80,7 @@ I am very late to writing this because I was struggling with my animation class.
 
 I rewrote this script so that the camera pans to the left when pressing the "A" key and right when pressing the "D" key. This was a fairly straightforward change, but I got a little stuck when I was trying to use the same variables to do different things. I ended up finding some references on the Unity Answer forums. I was also a little confused because the solution I found was to make a Vector3, but I didn't know I could assign a name to a Vector3. 
 
- **Sources:**
+### **Sources:**
 
    -[Keyboard Camera Movement] Unity Answer by fredzh
      https://answers.unity.com/questions/548794/how-to-move-a-camera-only-using-the-arrow-keys.html
