@@ -54,7 +54,7 @@ If I were to predict an age rating, it would probably be around a PEGI 12 or 16 
 
 **PRESENTATION-**
 
-Rig Config will have a slightly cartoonish, trashy, hand drawn art style. Visual inspirations include Monaho De Felizo's web comic Harvest Decay, the Rusty Lake and Cube Escape games, and Brett Helquist's cover art for Lemony Snicket's _A Series Of Unfortunate Events_.
+Rig Config will have a slightly cartoonish, trashy, hand drawn art style. Visual inspirations include Monaho De Feliso's web comic Harvest Decay, the Rusty Lake and Cube Escape games, and Brett Helquist's cover art for Lemony Snicket's _A Series Of Unfortunate Events_.
 
 Rig Config will not be an animation heavy game and most of the motion that is in the game will come from physics systems, the players actions, and simple visual effects.
 
