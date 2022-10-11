@@ -102,5 +102,32 @@ I rewrote this script so that the camera pans to the left when pressing the "A" 
 
 ## **_CursorControl script_**
 
-I made my second script, and I feel like I'm starting to develop a workflow. I can now move a custom mouse cursor in game! I made the cursor in Inkscape and exported it in a couple different formats. I originally tried to export it as a .svg file, but Unity didn't seem to support that file type for a cursor, so I instead made a .png version and that seemed to work better. It took me a bit of time to get the right size cursor.
+I made my second script, and I feel like I'm starting to develop a workflow. I can now move a custom mouse cursor in game! I made the cursor in Inkscape and exported it in a couple different formats. I originally tried to export it as a .svg file, but Unity didn't seem to support that file type for a cursor, so I instead made a .png version and that seemed to work better. It took me a bit of time to get the cursor to be the right size, but I eventually was able to settle on 47 x 50 pixels. I ran into a bit of difficulty the 
 
+
+**Sources:**
+
+  -[Mouse Code V2]
+    How To Change The Cursor In Unity! [Unity3D 2019 Beginner Tutorial] by OXMOND Tutorials
+     https://www.youtube.com/watch?v=W4SE0_cfAqc
+  
+  -[Starting point for Mouse Code]
+    Custom 2D Cursors in Unity by Nomical Games
+     https://www.youtube.com/watch?v=9IQ8riuiG2c
+  
+  -[Learning what Camera.ScreenToWorldPoint does]
+    https://docs.unity3d.com/ScriptReference/Camera.ScreenToWorldPoint.html
+  
+  -[Good Explanation of Screen and World Space]
+    Reddit Answer by Zeroto
+     https://www.reddit.com/r/Unity3D/comments/2b4k88/what_exactly_is_world_space_and_screen_space/
+ 
+  -[Texture2D class explanation]
+    https://docs.unity3d.com/ScriptReference/Texture2D.html
+QUESTIONS-----------------------
+ * 1. What is the difference between screen space and world space?
+ *              Answer: Screen space is what is viewable on the screen; world space is the world in which the game takes place.
+ *                          Screen position is a Vector2; World Position is a Vector3
+ * 2. What is the difference between a .png and a .bmp?
+ *              Answer: A PNG is compressed and lossless, whereas a BMP is uncompressed and lossless.
+ *                          BMP renders each individual pixel, whereas a PNG compresses them into a single image. BMPs are larger than PNGs as a result of this.
