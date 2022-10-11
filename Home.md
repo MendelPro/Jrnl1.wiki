@@ -91,7 +91,7 @@ I rewrote this script so that the camera pans to the left when pressing the "A" 
    -[Clamp On X Axis] Stack Overflow Answer by Steven Mills
      https://stackoverflow.com/questions/16031087/clamp-x-position-of-object-in-unity-3d
 
-  **Questions:**
+ ### **Questions:**
 
    _1. Why can I make a Vector3 a local variable?_
 
@@ -106,7 +106,7 @@ I rewrote this script so that the camera pans to the left when pressing the "A" 
 I made my second script, and I feel like I'm starting to develop a workflow. I can now move a custom mouse cursor in game! I made the cursor in Inkscape and exported it in a couple different formats. I originally tried to export it as a .svg file, but Unity didn't seem to support that file type for a cursor, so I instead made a .png version and that seemed to work better. It took me a bit of time to get the cursor to be the right size, but I eventually was able to settle on 47 x 50 pixels. I ran into a bit of difficulty the 
 
 
-**Sources:**
+### **Sources:**
 
   -[Mouse Code V2]
     How To Change The Cursor In Unity! [Unity3D 2019 Beginner Tutorial] by OXMOND Tutorials
@@ -126,7 +126,7 @@ I made my second script, and I feel like I'm starting to develop a workflow. I c
   -[Texture2D class explanation]
     https://docs.unity3d.com/ScriptReference/Texture2D.html
 
-**Questions:**
+### **Questions:**
 
  _1. What is the difference between screen space and world space?_
           
