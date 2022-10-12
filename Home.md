@@ -106,7 +106,15 @@ I rewrote this script so that the camera pans to the left when pressing the "A" 
 
 ## **_CursorControl script_**
 
-I made my second script, and I feel like I'm starting to develop a workflow. I can now move a custom mouse cursor in game! I made the cursor in Inkscape and exported it in a couple different formats. I originally tried to export it as a .svg file, but Unity didn't seem to support that file type for a cursor, so I instead made a .png version and that seemed to work better. It took me a bit of time to get the cursor to be the right size, but I eventually was able to settle on 47 x 50 pixels. I ran into a bit of difficulty the 
+I made my second script, and I feel like I'm starting to develop a workflow. I can now move a custom mouse cursor in game! I made the cursor in Inkscape and exported it in a couple different formats. I originally tried to export it as a .svg file, but Unity didn't seem to support that file type for a cursor, so I instead made a .png version and that seemed to work better. It took me a bit of time to get the cursor to be the right size, but I eventually was able to settle on 47 x 50 pixels. I will undoubtedly need to remake the default cursor, but I think it should work fine for the prototype. 
+
+I did run into some difficulty getting the cursor to work as intended. I initially ran the cursor in the `Update()` method, but that caused the cursor to flicker since its position changed each frame. I switched it to the ``Start()`` method, which made it work. 
+
+Once I was able to get the cursor working, I still was getting some errors in the console, so I spent a bit of time debugging those. For the most part, the issues lied with settings in the engine rather than issues with my code, so now I know to be mindful of that.
+
+I did meet a guy named Kurt Dekker in the Unity forums who may be a very good resource if I'm really stuck on a certain issue. 
+
+Overall, I think the `CursorControl` is in a decent starting position. The only issue I will probably have to address is that the cursor can still move outside of the view of the screen, which may cause problems later on. For now though, it's a minor issue I'll come back to. The bigger priority will be to add a way to switch between cursors when hovering over selectable objects. I will have to make more cursors.
 
 
 ### **Sources:**
@@ -143,6 +151,8 @@ I made my second script, and I feel like I'm starting to develop a workflow. I c
 
 
 ### **Errors/Solutions**
+
+From now on in these journal entries, I'm gonna be documenting my debugging process in the Errors/Solutions sections. Once I finish the prototype of the game, I will compile all of these into a spreadsheet so that if I ever run into these issues in the future, I will be able to easily search them up.
   
   **1> NullReferenceException: Object reference not set to an instance of an object**
   
@@ -171,3 +181,12 @@ I made my second script, and I feel like I'm starting to develop a workflow. I c
    **FIX: Set texture type of sprite to Cursor.**
 
        [Source-- Answer by ArchVen]: https://forum.unity.com/threads/invalid-texture-used-for-cursor-check-importer-settings-warning-spam-since-unity-5-4-update.435004/]
+
+
+# ENTRY 5
+##  TODO
+- Make a context-based Cursor design
+- Make selectable objects
+
+### FIX LATER
+- Lock the cursor in the screen space, it currently can move out of the bounds of the screen.
