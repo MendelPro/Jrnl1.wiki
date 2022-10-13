@@ -2,19 +2,26 @@
 
 # **Overview**
 
-Rig Config is a point and click physics puzzle game about building weird computer setups for inhabitants of a city hidden under the sewers of Philadelphia. As a member of the Sewertown Reek Squad, it is your duty to plug in cables, angled cables, balance objects, 
+Rig Config is a point and click physics puzzle game about building workable computer setups in difficult spaces throughout a city hidden under the Philadelphia sewers. As a member of the Sewertown Reek Squad, it is your duty to create a workable, user-friendly work spaces by any means necessary. You will have to keep electronics from getting soiled with sewer water, balance unsteady objects, and do what ever you can to meet the clients' demands for their work space.
 
 
 # **Background**
 
 In the dingiest corners of Philadelphia, the ones that outsiders never go to, there exists a network of strange dumpsters. These are no ordinary dumpsters, as they are merely the entry ways to a hidden city located beneath the Philadelphia sewers. This is how you get to Sewertown (working title). In Rig Config, you play as a worker for Reek Squad-- the tech department of Sewertown.
 
-Sewertown survives off of the forgotten litter of Philadelphia. A torn, soiled couch left next to the dumpster becomes a luxury bed for a Sewertown resident. A broken, wooden dresser makes for an excellent desk. This same principle applies to the computers.
+Sewertown survives off of the forgotten litter of Philadelphia. A torn, soiled couch left next to the dumpster becomes a luxury bed for a Sewertown resident. A broken, wooden dresser makes for an excellent desk. A dented shopping cart functions as a 
 
+This same principle applies to the computers. Old CRT monitors are gold in Sewertown as long as they project an image. A mouse with a frayed cable is still a mouse that works. A broken keyboard is still a usable for someone. The lost-and-found nature of Sewertown makes it 
+
+
+# Features
+
+### A visual 
 
 # **Story**
 
 Rig Config is not a directly story driven game, but its world will capture the imagination of players. Every level is a small vignette of both the bigger world, and an individual inhabitant of Sewertown. Throughout the game, players will see the class disparity between the inhabitants of the city, set up many types of absurd computers, learn bits and pieces about the backgrounds of different characters, and discover the secrets of Sewertown.
+
 
 
 # **Characters**
@@ -71,3 +78,9 @@ Rig Config is intended to release on Windows through Itch.io, Steam, and GOG. If
 # **Intended Controls**
 
 The game is designed to be played with Mouse and Keyboard, but if the game does well enough, I will add controller support.
+
+# Intended Mood
+
+I want the potential audience to be intrigued by the either concept or the presentation of Rig Config. The game is meant to be a combination of the bizarre and the mundane. Setting up a computer is a mundane task, but a place like Sewertown is definitely bizarre. Setting up a computer in Sewertown is an absurd task. 
+
+Players will look at Rig Config as admittedly 
