@@ -2,7 +2,7 @@
 
 # **Overview**
 
-Rig Config is a point and click physics puzzle game about building weird computer setups for inhabitants of a city hidden under the sewers of Philadelphia. You are a member of the W
+Rig Config is a point and click physics puzzle game about building weird computer setups for inhabitants of a city hidden under the sewers of Philadelphia. As a member of the Sewertown Reek Squad, it is your duty to plug in cables, angled cables, balance objects, 
 
 
 # **Background**
