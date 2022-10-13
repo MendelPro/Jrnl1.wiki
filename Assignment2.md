@@ -16,7 +16,22 @@ This same principle applies to the computers. Old CRT monitors are gold in Sewer
 ---
 # Features
 
-### A visual 
+** A point and click interface with 2-button camera controls ** 
+
+** A simple physics system **
+
+** A distinct visual style inspired by hand drawn art and visual collages ** 
+
+** Open ended puzzles designed to test the player's spacial problem solving.**
+
+** A very bizarre setting that captures the imagination. **
+
+** Dynamic cable physics **
+
+** A navigable hub office from which levels can be selected. **
+
+** Physics-based sound design system **
+
 ---
 # **Story**
 
