@@ -83,4 +83,6 @@ The game is designed to be played with Mouse and Keyboard, but if the game does 
 
 I want the potential audience to be intrigued by the either concept or the presentation of Rig Config. The game is meant to be a combination of the bizarre and the mundane. Setting up a computer is a mundane task, but a place like Sewertown is definitely bizarre. Setting up a computer in Sewertown is an absurd task. 
 
+I want the concept to draw in the target audience, 
+
 Players will look at Rig Config as admittedly 
