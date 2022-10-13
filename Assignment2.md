@@ -1,5 +1,4 @@
-****WIP: I'm writing this less than an hour before class starts, so it's quite rough around the edges. I will be polishing this up over the next week or so, so think of this as more of a first draft than a finished assignment.****
-
+# Rig Config
 
 # **Overview**
 
