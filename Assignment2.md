@@ -2,9 +2,7 @@
 
 # **Overview**
 
-# **Brief Summary Of Gameplay**
-
-Rig Config is a point and click physics puzzle game.
+Rig Config is a point and click physics puzzle game about building weird computer setups for inhabitants of a city hidden under the sewers of Philadelphia. You are a member of the W
 
 
 # **Background**
@@ -53,7 +51,7 @@ If I were to predict an age rating, it would probably be around a PEGI 12 or 16 
 
 # **Presentation**
 
-Rig Config will have a slightly cartoonish, trashy, hand drawn art style. Visual inspirations include Monaho De Feliso's web comic Harvest Decay, the Rusty Lake and Cube Escape games, and Brett Helquist's cover art for Lemony Snicket's _A Series Of Unfortunate Events_.
+Rig Config will have a slightly cartoonish, trashy, hand drawn art style. Visual inspirations include Monaho De Feliso's web comic _Harvest Decay_, the _Rusty Lake_ and _Cube Escape_ games, and Brett Helquist's cover art for Lemony Snicket's _A Series Of Unfortunate Events_.
 
 Rig Config will not be an animation heavy game and most of the motion that is in the game will come from physics systems, the players actions, and simple visual effects.
 
