@@ -71,11 +71,11 @@ In the final version, the backgrounds will be made up from hand drawn layers tha
 I will also be making custom sound effects for the game. I will record sound effects using my Zoom Handy Pro H4N portable recording device and edit/produce them using Adobe Audition 2018. At a later stage of development, I will likely implement audio middleware software (either FMOD or Wwise) to make more advanced soundscapes. I designed a physics-based audio collision system that automatically adjusts the pitch and volume of a sound depending on the mass and velocity of mobile and stationary objects. By the time the game is in an alpha state, I will develop and implement this system into Rig Config using C#. This will make it so I have to make fewer sound effects and it will make the soundscape more lively.
 
 ---
-# **Intended Platforms**
+# Intended Platforms
 
 Rig Config is intended to release on Windows through Itch.io, Steam, and GOG. If the game does well enough, I will port it to Mac and Linux. After that, it will be ported to at least one consoles and at least one joke platform (GameGear or something like that).
 ---
-# **Intended Controls**
+# Intended Controls
 
 The game is designed to be played with Mouse and Keyboard, but if the game does well enough, I will add controller support.
 ---
