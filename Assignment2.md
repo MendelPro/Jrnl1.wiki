@@ -4,7 +4,7 @@
 
 Rig Config is a point and click physics puzzle game about building workable computer setups in difficult spaces throughout a city hidden under the Philadelphia sewers. As a member of the Sewertown Reek Squad, it is your duty to create a workable, user-friendly work spaces by any means necessary. You will have to keep electronics from getting soiled with sewer water, balance unsteady objects, and do what ever you can to meet the clients' demands for their work space.
 
-
+---------------------------------------------
 # **Background**
 
 In the dingiest corners of Philadelphia, the ones that outsiders never go to, there exists a network of strange dumpsters. These are no ordinary dumpsters, as they are merely the entry ways to a hidden city located beneath the Philadelphia sewers. This is how you get to Sewertown (working title). In Rig Config, you play as a worker for Reek Squad-- the tech department of Sewertown.
@@ -83,6 +83,8 @@ The game is designed to be played with Mouse and Keyboard, but if the game does 
 
 I want the potential audience to be intrigued by the either concept or the presentation of Rig Config. The game is meant to be a combination of the bizarre and the mundane. Setting up a computer is a mundane task, but a place like Sewertown is definitely bizarre. Setting up a computer in Sewertown is an absurd task. 
 
-I want the concept to draw in the target audience, 
+The mundane concept will intrigue the target audience, the 
 
-Players will look at Rig Config as admittedly 
+-
+
+The deeper the player goes into Rig Config, the more they will realise that it's actually a satirical game with a lot more to say than it appears. My favourite pieces of media are the ones that I keep thinking about outside of experiencing it. 
