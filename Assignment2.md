@@ -97,10 +97,10 @@ The game is designed to be played with Mouse and Keyboard, but if the game does 
 
 ---
 # Intended Mood
-
+ ## FINISH/FIX
 I want the potential audience to be intrigued by the either concept or the presentation of Rig Config. The game is meant to be a combination of the bizarre and the mundane. Setting up a computer is a mundane task, but a place like Sewertown is definitely bizarre. Setting up a computer in Sewertown is an absurd task. 
 
-The mundane concept will intrigue the target audience, but the 
+
 
 The deeper the player goes into Rig Config, the more they will realise that it's actually a satirical game with a lot more to say than it appears on the surface. My favourite games (Kentucky Route Zero, What Remains of Edith Finch, Darkwood, etc.) are the ones that I continue to think about outside of experiencing/playing them, and I want Rig Config to affect players in a similar way. I want them to come for the gameplay and stay for everything around it. The game will be more than just a "funny computer-building simulator". Even though it's a simple game, I want it to have things to say about complicated topics.
 
