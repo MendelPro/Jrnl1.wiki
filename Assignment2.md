@@ -85,6 +85,6 @@ I want the potential audience to be intrigued by the either concept or the prese
 
 The mundane concept will intrigue the target audience, the 
 
--
+---
 
 The deeper the player goes into Rig Config, the more they will realise that it's actually a satirical game with a lot more to say than it appears. My favourite pieces of media are the ones that I keep thinking about outside of experiencing it. 
