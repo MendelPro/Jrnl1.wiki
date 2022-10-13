@@ -93,3 +93,4 @@ The deeper the player goes into Rig Config, the more they will realise that it's
 ---
 # The Prototype
 
+The full version of Rig Config will not be completed by the end of this class, as it's too ambitious to get done in such a short period of time. As such, the version of the game I will be turning in for the final exam will simply be a prototype. It will be made up of one or two levels containing the core mechanics, some rough art assets, and basic examples of some of the systems (physics, water, cables). It will be lacking in audiovisual polish, and the art-style will not be fully realised. However, the prototype will be a fully playable proof of concept that will have enough content to be entertaining.
