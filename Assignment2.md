@@ -1,26 +1,26 @@
 ****WIP: I'm writing this less than an hour before class starts, so it's quite rough around the edges. I will be polishing this up over the next week or so, so think of this as more of a first draft than a finished assignment.****
 
 
-**OVERVIEW-**
+# **OVERVIEW-**
 
-**BRIEF SUMMARY OF GAMEPLAY-**
+# **BRIEF SUMMARY OF GAMEPLAY-**
 
 Rig Config is a point and click physics puzzle game.
 
 
-**BACKGROUND-**
+# **BACKGROUND-**
 
 In the dingiest corners of Philadelphia, the ones that outsiders never go to, there exists a network of strange dumpsters. These are no ordinary dumpsters, as they are merely the entry ways to a hidden city located beneath the Philadelphia sewers. This is how you get to Sewertown (working title). In Rig Config, you play as a worker for Reek Squad-- the tech department of Sewertown.
 
 Sewertown survives off of the forgotten litter of Philadelphia. A torn, soiled couch left next to the dumpster becomes a luxury bed for a Sewertown resident. A broken, wooden dresser makes for an excellent desk. This same principle applies to the computers.
 
 
-**STORY-**
+# **STORY-**
 
 Rig Config is not a directly story driven game, but its world will capture the imagination of players. Every level is a small vignette of both the bigger world, and an individual inhabitant of Sewertown. Throughout the game, players will see the class disparity between the inhabitants of the city, set up many types of absurd computers, learn bits and pieces about the backgrounds of different characters, and discover the secrets of Sewertown.
 
 
-**CHARACTERS-**
+# **CHARACTERS-**
 
 The game will not have many onscreen characters, but being that you set up people's computers in their living/working spaces, every level is visually and mechanically reflective of the person who lives there.
 
@@ -31,7 +31,7 @@ Instead of telling all this backstory to the player through written dialogue, it
 The player learns about the character throughout solving the puzzle. Although it may not be as easy to make all these art/physics assets as it would be to simply write a text-based backstory for the characters/levels, it will be more time efficient to do this since it will combine the storytelling, visuals, and gameplay into a single package. It will also be more engaging from a player's standpoint because they don't have to stop the game to read a backstory, and through organically playing the level and discovering what objects are and aren't interactive, their mind will fill in the blanks of story. 
 
 
-**GAME FLOW-**
+# **GAME FLOW-**
 
 Rig Config is a level-based game. In its final form, the levels will be selected in the Reek Squad offices through letters and emails that the player receives over the course of the game. It functions similarly to a hub level. However, that won't be in the game until a later stage of development.
 
@@ -44,7 +44,7 @@ Over the course of the game, the levels will get more and more involved and absu
 I am hoping that parts of the game will make players laugh, partially at things they do and partially at in-game jokes/gags.
 
 
-**RATING-**
+# **RATING-**
 
 As of right now, I'm not aiming for a particular rating yet, as that will be figured out closer to the final release of the game. However, there will likely be visual references to tobacco or drugs throughout the game, in addition to some suggestive themes. Each level will have a briefing that may have swear certain words or innuendos (should I give examples). There won't be much on-screen violence reminiscent of real life, but there may be static depictions of weapons or bloodstains laying around, but they are neither the focus of the game. There may be a level where the player will have to use a fire arm to complete a puzzle, but there won't be any gunshots or anything like that. Functionally, it'll be no different than a stand to rest physics objects against.
 
@@ -52,7 +52,7 @@ If I were to predict an age rating, it would probably be around a PEGI 12 or 16 
 
 
 
-**PRESENTATION-**
+# **PRESENTATION-**
 
 Rig Config will have a slightly cartoonish, trashy, hand drawn art style. Visual inspirations include Monaho De Feliso's web comic Harvest Decay, the Rusty Lake and Cube Escape games, and Brett Helquist's cover art for Lemony Snicket's _A Series Of Unfortunate Events_.
 
@@ -67,10 +67,10 @@ In the final version, the backgrounds will be made up from hand drawn layers tha
 I will also be making custom sound effects for the game. I will record sound effects using my Zoom Handy Pro H4N portable recording device and edit/produce them using Adobe Audition 2018. At a later stage of development, I will likely implement audio middleware software (either FMOD or Wwise) to make more advanced soundscapes. I designed a physics-based audio collision system that automatically adjusts the pitch and volume of a sound depending on the mass and velocity of mobile and stationary objects. By the time the game is in an alpha state, I will develop and implement this system into Rig Config using C#. This will make it so I have to make fewer sound effects and it will make the soundscape more lively.
 
 
-**INTENDED PLATFORMS-**
+# **INTENDED PLATFORMS-**
 
 Rig Config is intended to release on Windows through Itch.io, Steam, and GOG. If the game does well enough, I will port it to Mac and Linux. After that, it will be ported to at least one consoles and at least one joke platform (GameGear or something like that).
 
-**INTENDED CONTROLS-**
+# **INTENDED CONTROLS-**
 
 The game is designed to be played with Mouse and Keyboard, but if the game does well enough, I will add controller support.
