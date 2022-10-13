@@ -74,10 +74,12 @@ I will also be making custom sound effects for the game. I will record sound eff
 # Intended Platforms
 
 Rig Config is intended to release on Windows through Itch.io, Steam, and GOG. If the game does well enough, I will port it to Mac and Linux. After that, it will be ported to at least one consoles and at least one joke platform (GameGear or something like that).
+
 ---
 # Intended Controls
 
 The game is designed to be played with Mouse and Keyboard, but if the game does well enough, I will add controller support.
+
 ---
 # Intended Mood
 
