@@ -106,7 +106,7 @@ Rig Config is a relatively simple game, so it will have a relatively simple cont
 - [Hold Mouse2 on object] - Pickup and move mobile objects (keyboards, cables, monitors, etc.)
 
 ---
-# Intended Mood
+# Intended Mood/Emotional Textures
  ## FINISH/FIX
 I want the potential audience to be intrigued by the either concept or the presentation of Rig Config. The game is meant to be a combination of the bizarre and the mundane. Setting up a computer is a mundane task, but a place like Sewertown is definitely bizarre, and when those things are merged together, the resulting experience is one drenched in absurdity.
 
