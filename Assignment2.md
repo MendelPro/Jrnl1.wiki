@@ -100,10 +100,10 @@ The game is designed to be played with Mouse and Keyboard, but if the game does 
 Rig Config is a relatively simple game, so it will have a relatively simple control scheme. There are very few core mechanics, and there should only be  as it's essentially just a game based around moving objects around with your mouse and slightly moving the camera.  Anyone from veteran point and click players to first time gamers should be able to jump into Rig Config with no hassle. For the full version of the game, I'm gonna get my mother to playtest it, and she doesn't play any video games. If she is able to play it without instruction, then the controls are 100% finished.
 
 ### Current Planned Control Scheme - Mouse and Keyboard
-- [A] Pan Camera left
-- [D] Pan camera right
-- [Click Mouse1] Interact with stationary objects (opening drawers, turning on computers, etc.)
-- [Hold Mouse2 on object] Pickup and move mobile objects (keyboards, cables, monitors, etc.)
+- [A] - Pan Camera left
+- [D] - Pan camera right
+- [Click Mouse1] - Interact with stationary objects (opening drawers, turning on computers, etc.)
+- [Hold Mouse2 on object] - Pickup and move mobile objects (keyboards, cables, monitors, etc.)
 
 ---
 # Intended Mood
