@@ -197,9 +197,6 @@ Relatively short one today.
 
 The Midterm was due Thursday last week, so I spent most of my time on that. The task was to essentially create a design document for the game. Wasn't particularly enjoyable to work on, but I think it's definitely a necessary part of the development process. If it were up to me, though, I would've made it just a little bit later into development, like once I had a working prototype with a base level of features. I spent the last several weeks writing most of the design doc during class. In fact, I adapted most of it from my Assignment 2, which helped accelerate my progress on writing it. The week before the midterm was due, I figured I had done most of the hard work. I just had to add and edit a few sentences here and there, format the document, and add in some visuals.
 
-While this was technically true, I underestimated how much time it would take to finish it. Rig Config is a simple game, so 
+While that list seemed relatively straightforward, I underestimated how much time it would take to finish all of those tasks.
 
-
-
-Although I had basic camera and mouse movement implemented, I wanted to include some prototypes of visual assets as well. I knew what kind of art style I wanted, 
-
+Although I had basic camera and mouse movement implemented, I wanted to include some prototypes of visual assets as well. I knew what kind of art style I wanted the game to have, as well as where I took creative inspiration from. I decided to make some mood boards that compiled all these artistic influences into one place in order to both describe the visual style of Sewertown, and to ground my vision for the game. They ended up taking a bit longer to arrange than I expected.
