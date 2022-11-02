@@ -28,7 +28,7 @@ Rig Config doesn't have a traditional narrative structure as much as it tells th
 
 Here's one of the earlier levels, Dresser To Kill. This level will be featured in the prototype.
 
-
+This level brings us to a basement suite of an apartment building on Fishbone Alley. The man who lives here is named Dirk. He's a heavy smoker with a gambling addiction, and he wasted his money on lottery tickets instead of paying for his house, which brought him to the city beneath the sewers. To make ends meet, he became a dog trainer despite having no prior experience working with dogs.
 
 The challenge of this level is to set up a small computer case, a CRT Monitor, an oversized keyboard, and a mouse in a room containing a slightly narrow dresser, an empty dog crate, a trashbin, and one power outlet in the wall. There are multiple solutions for this level, but it's fair strightforward. It will teach the player that drawers can be removed from the dresser.
 
