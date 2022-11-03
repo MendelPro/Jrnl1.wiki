@@ -12,6 +12,7 @@ Rig Config doesn't open with a title screen, studio logos, or anything like that
 The opening level takes place in the player's Reek Squad office, which also doubles as their home base. It has a single desk an in-built power outlet, along with some minor interactable items in the background and other places. On the desk is a single Craptop (laptop), a power cable, and a note containing a short background on the Reek Squad. For the prototype, the note will just contain the background, the goal of the game, and the controls. In the final game, the note will be written by the mysterious boss of the Reek Squad, and may give the player some background on who they're playing as/how they ended up in this situation.
 
 [Include mockup of the opening level]
+![Storyboard3](https://user-images.githubusercontent.com/112512856/199822076-bbfc444e-c33f-41c5-95b9-a467f2532a33.jpg)
 
 
 ## Tutorial
