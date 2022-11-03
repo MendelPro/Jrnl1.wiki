@@ -5,7 +5,8 @@
 
 Rig Config doesn't open with a title screen, studio logos, or anything like that. The first thing the player sees upon opening the game is the logo for the Reek Squad against a dark background. After the player presses [Spacebar] on the keyboard, the camera zooms into the logo, eventually passing through it (like the opening of Captain Disillusion's bigger videos) into the opening level.
 
-[Include image of potential logo and a gif of Captain Disillusion's video opening]
+[Mockup of potential logo and a gif of Captain Disillusion's video opening]
+![yjiy6q34](https://user-images.githubusercontent.com/112512856/199842667-32be1d9c-5594-41a6-96d2-ca1a6099e109.png)
 
 
 ## Opening Level -- Reek Squad office
